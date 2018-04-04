@@ -1,4 +1,4 @@
-# POST /user
+# /user
 Creates a new user
 
 * **URL:** /user
