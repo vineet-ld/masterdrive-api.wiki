@@ -2,3 +2,4 @@
 ### User
 * [Create new user](https://github.com/vineet-ld/masterdrive-api/wiki/Create-New-User)
 * [Login user](https://github.com/vineet-ld/masterdrive-api/wiki/Login-User)
+* [Get logged in user](https://github.com/vineet-ld/masterdrive-api/wiki/Get-Logged-In-User)
