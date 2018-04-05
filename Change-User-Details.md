@@ -69,3 +69,6 @@ Change user details
     }
   });
 ```
+
+* **Comments**
+If the request is made with the password paramater, the password will be changed and a new auth token will be generated, deleting all the previously existing auth tokens.
