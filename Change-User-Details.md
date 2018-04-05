@@ -34,6 +34,8 @@ Change user details
 
   Success Code: 304 Not Modified
 
+  Content: None
+
 * **Error Responses**
 
   * **Invalid name parameter**
