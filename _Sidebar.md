@@ -1,3 +1,3 @@
 ## [MasterDrive API](https://github.com/vineet-ld/masterdrive-api/wiki/Index)
 ### User
-* [Create new user](https://github.com/vineet-ld/masterdrive-api/wiki/POST--user)
+* [Create new user](https://github.com/vineet-ld/masterdrive-api/wiki/Create-New-User)
