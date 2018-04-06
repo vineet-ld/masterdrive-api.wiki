@@ -1,4 +1,4 @@
-# /user/logout
+# /user/logout/all
 Logs out the user from all devices
 
 * **URL:** /user/logout/all
