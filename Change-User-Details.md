@@ -20,6 +20,12 @@ Change user details
 
   Status Code: 200 OK
 
+  Headers:
+
+  | Name        | Values    | 
+  | ----------- | --------- | 
+  | `x-auth`    | String    |
+
   Content:
   
   | Name        | Values    | 
