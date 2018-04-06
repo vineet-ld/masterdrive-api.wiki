@@ -5,3 +5,4 @@
 * [Get logged in user](https://github.com/vineet-ld/masterdrive-api/wiki/Get-Logged-In-User)
 * [Change user details](https://github.com/vineet-ld/masterdrive-api/wiki/Change-User-Details)
 * [Logout user](https://github.com/vineet-ld/masterdrive-api/wiki/Logout-User)
+* [Logout user from all devices](https://github.com/vineet-ld/masterdrive-api/wiki/Logout-User-From-All-Devices)
