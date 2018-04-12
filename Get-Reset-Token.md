@@ -52,4 +52,4 @@ Get the reset token
 ***
 
 
-[Update the Password]()
+[Update the password](https://github.com/vineet-ld/masterdrive-api/wiki/Update-Password)
