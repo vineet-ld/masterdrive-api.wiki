@@ -7,3 +7,6 @@
 * [Logout user](https://github.com/vineet-ld/masterdrive-api/wiki/Logout-User)
 * [Logout user from all devices](https://github.com/vineet-ld/masterdrive-api/wiki/Logout-User-From-All-Devices)
 * [Reset Password](https://github.com/vineet-ld/masterdrive-api/wiki/Reset-Password)
+  1. [Initiate a password reset](https://github.com/vineet-ld/masterdrive-api/wiki/Initiate-a-Password-Reset)
+  2. [Get a reset token](https://github.com/vineet-ld/masterdrive-api/wiki/Get-Reset-Token)
+  3. [Update the password](https://github.com/vineet-ld/masterdrive-api/wiki/Update-Password)
