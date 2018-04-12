@@ -64,4 +64,4 @@ Initiates the process of resetting a password
 ***
 
 
-[Get Reset Token]()
+[Get Reset Token](https://github.com/vineet-ld/masterdrive-api/wiki/Get-Reset-Token)
