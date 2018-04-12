@@ -9,7 +9,7 @@ Update the password
 
 * **Data Params:**
 
- | Properties  | Values    | Description |
+  | Properties  | Values    | Description |
   | ----------- | --------- | ----------- |
   | `password`  | String    | Required |
 
