@@ -7,12 +7,7 @@ Get the reset token
 
 * **URL Params:** None
 
-* **Data Params:**
-  
-  | Properties  | Values    | Description |
-  | ----------- | --------- | ----------- |
-  | `email`     | String    | Required |
-  | `redirectUrl ` | String    | Required |
+* **Data Params:** None
 
 * **Authentication:** One Time Authentication 
 
