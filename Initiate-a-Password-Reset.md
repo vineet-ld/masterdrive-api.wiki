@@ -20,6 +20,8 @@ Initiates the process of resetting a password
 
   Status Code: 202 Accepted
 
+  Content: None
+
 * **Error Responses**
 
   * **Invalid or missing parameters**
