@@ -21,6 +21,8 @@ Get the reset token
   | ----------- | --------- | 
   | `x-reset`    | String    |  
 
+  Content: None
+
 * **Error Responses**
 
   * **Invalid or missing temporary token**
