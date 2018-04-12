@@ -25,6 +25,16 @@ Update the password
   | ----------- | --------- | 
   | `x-auth`    | String    |  
 
+  Content:
+  
+  | Name        | Values    | 
+  | ----------- | --------- | 
+  | `_id`       | String    |
+  | `name`      | String    |
+  | `email`     | String    |
+  | `createdOn` | Number    |
+  | `modifiedOn`| Number    |
+
 * **Error Responses**
 
   * **Missing password field**
