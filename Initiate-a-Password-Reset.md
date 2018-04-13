@@ -12,7 +12,6 @@ Initiates the process of resetting a password
   | Properties  | Values    | Description |
   | ----------- | --------- | ----------- |
   | `email`     | String    | Required |
-  | `redirectUrl ` | String    | Required |
 
 * **Authentication:** Not Required
 
@@ -47,8 +46,7 @@ Initiates the process of resetting a password
     dataType: "json",
     type : "POST",
     data : {
-      email:"vineet@test.com",
-      redirectUrl:"http://www.masterdrive.us"
+      email:"vineet@test.com"
     },
     success : function(r) {
       console.log(r);
@@ -58,10 +56,9 @@ Initiates the process of resetting a password
 
 * **Comment**
 
-  This call does not send anything in the response. Instead, email with the `redirectUrl` and the one time 
-  temporary token is sent to the recipient requesting the password reset. From the above code sample, the reset 
-  password link in the email will look like http://www.masterdrive.us/?code=wejfnjfwfwelfm2j3irj2239jpsidlekwdjp
-
+  This call does not send anything in the response. Instead, email is sent to the requester of change password 
+  with a reset link. The reset link will be FE_DOMAIN/password/reset?code=kbkkcnkcbabcweio2o2, where FE_DOMAIN 
+  is the environment variable set denoting the front-end domain
 
 ***
 
