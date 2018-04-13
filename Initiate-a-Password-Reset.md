@@ -60,6 +60,9 @@ Initiates the process of resetting a password
   with a reset link. The reset link will be FE_DOMAIN/password/reset?code=kbkkcnkcbabcweio2o2, where FE_DOMAIN 
   is the environment variable set denoting the front-end domain
 
+  Configure your front-end to listen to /password/reset. The code parameter added to the URL is the temporary 
+  code needed to get the reset token.
+
 ***
 
 
