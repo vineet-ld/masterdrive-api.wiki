@@ -74,4 +74,5 @@ Creates a new user
 
 * **Comment**
 
-A new user will be created with the verified property set to `false`. In addition to the `x-auth` token, a `x-verify` token is generated and a verification link is sent to the user's email address.
+  A new user will be created with the verified property set to `false`. In addition to the `x-auth` token, a `x- 
+  verify` token is generated and a verification link is sent to the user's email address.
