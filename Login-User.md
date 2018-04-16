@@ -46,6 +46,10 @@ Sign in a user
 
     Status Code: 401 Unauthorized
 
+  * **Unverified User**
+
+    Status Code: 403 Forbidden
+
   **Content**
 
   | Name        | Values    | 
