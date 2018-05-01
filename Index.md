@@ -8,3 +8,5 @@
 * [Logout user](https://github.com/vineet-ld/masterdrive-api/wiki/Logout-User)
 * [Logout user from all devices](https://github.com/vineet-ld/masterdrive-api/wiki/Logout-User-From-All-Devices)
 * [Reset Password](https://github.com/vineet-ld/masterdrive-api/wiki/Reset-Password)
+## Account
+* [Add new account]
