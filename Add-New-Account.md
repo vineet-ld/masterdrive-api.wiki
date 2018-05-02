@@ -40,10 +40,6 @@ Adds a new account
 
     Status Code: 401 Unauthorized
 
-  * **Duplicate Account Name**
-
-    Status Code: 409 Conflict
-
   **Content**
 
   | Name        | Values    | 
