@@ -1,7 +1,7 @@
 # /account
 Adds a new account
 
-* **URL:** /accout
+* **URL:** /account
 
 * **Method:** `POST`
 
