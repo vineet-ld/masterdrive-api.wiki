@@ -51,9 +51,8 @@ Get an access token and save in database
 
     Status Code: 401 Unauthorized
 
-  * **Duplicate Email ID**
-
-    Status Code: 409 Conflict
+  * **Account not found**
+    Status Code: 404 Not Found
 
   **Content**
 
