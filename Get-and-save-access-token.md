@@ -52,6 +52,7 @@ Get an access token and save in database
     Status Code: 401 Unauthorized
 
   * **Account not found**
+
     Status Code: 404 Not Found
 
   **Content**
