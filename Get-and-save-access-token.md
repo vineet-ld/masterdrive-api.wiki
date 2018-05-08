@@ -6,6 +6,7 @@ Get an access token and save in database
 * **Method:** `PATCH`
 
 * **URL Params:**
+
   | Properties  | Values    | Description |
   | ----------- | --------- | ----------- |
   | `id`        | String    | Required    |
